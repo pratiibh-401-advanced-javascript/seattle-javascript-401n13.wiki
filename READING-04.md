@@ -1,0 +1,1 @@
+During traversal of linked lists,  foreach and for loops cannot be used.   The best idea is to use a while() loop, which will allow for constant checking that the next node isn't null (the next value tells us  where next reference is pointing).
